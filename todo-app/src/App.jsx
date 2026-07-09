@@ -98,7 +98,7 @@ function App() {
               className="bg-gray-300 hover:bg-gray-400 p-2 font-bold text-black rounded-md"
               title="Bold selected text"
             >
-              B
+             Bold
             </button>
             <div
               ref={inputRef}
